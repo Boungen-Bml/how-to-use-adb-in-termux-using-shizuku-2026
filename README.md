@@ -1,1 +1,9 @@
 # how-to-use-adb-in-termux-using-shizuku-2026
+
+```termux-setup-storage```
+
+```sh /sdcard/Ko/rish -c "cat /sdcard/Ko/rish" > ~/rish```
+
+```sh /sdcard/Ko/rish -c "cat /sdcard/Ko/rish_shizuku.dex" > ~/rish_shizuku.dex```
+
+```chmod +x ~/rish ~/rish_shizuku.dex```
