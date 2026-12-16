@@ -2,7 +2,7 @@
 
 ```termux-setup-storage```
 
-``rish.sh``
+``sh rish``
 
 
 
