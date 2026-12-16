@@ -14,3 +14,5 @@
 ```sh /sdcard/Ko/rish -c "cat /sdcard/Ko/rish_shizuku.dex" > ~/rish_shizuku.dex```
 
 ```chmod +x ~/rish ~/rish_shizuku.dex```
+
+```sh /sdcard/Ko/greeting-v1.sh -c "cat /sdcard/Ko/greeting-v1.sh```
