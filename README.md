@@ -15,4 +15,7 @@
 
 ```chmod +x ~/rish ~/rish_shizuku.dex```
 
-```sh /sdcard/Ko/greeting-v1.sh -c "cat /sdcard/Ko/greeting-v1.sh```
+```sh /sdcard/Ko/rish -c "cat /sdcard/Ko/greeting-v1.sh" > ~/greeting-v1.sh```
+
+```chmod +x ~/greeting-v1.sh```
+
