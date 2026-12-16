@@ -4,7 +4,7 @@
 
 ``sh rish``
 
-
+```exit```
 
 
 ```termux-setup-storage```
