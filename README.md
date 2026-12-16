@@ -19,3 +19,4 @@
 
 ```chmod +x ~/greeting-v1.sh```
 
+```greeting-v1.sh```
